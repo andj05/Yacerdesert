@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explora nuestro catálogo completo de postres artesanales: flanes, carlota, pudines, tortas, tres leches, cheesecakes y más.">
+    <title>Nuestros Postres - YRdesserts</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-logo">
+                <span>YRdesserts</span>
+            </a>
+
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="navbar-menu">
+                <li><a href="index.html" class="navbar-link">Inicio</a></li>
+                <li><a href="postres.html" class="navbar-link">Nuestros Postres</a></li>
+                <li><a href="historia.html" class="navbar-link">Nuestra Historia</a></li>
+                <li><a href="menu.html" class="navbar-link">Menú</a></li>
+                <li><a href="contacto.html" class="navbar-link">Contacto</a></li>
+                <li><a href="#" class="navbar-cta" data-whatsapp-product="Consulta General">Hacer Pedido</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="section"
+        style="padding-top: 120px; background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-beige) 100%);">
+        <div class="container text-center">
+            <h1>Nuestros Postres Artesanales</h1>
+            <p style="max-width: 700px; margin: 0 auto; font-size: 1.125rem;">
+                Descubre nuestra deliciosa variedad de postres hechos con amor y los mejores ingredientes.
+                Cada uno preparado especialmente para ti.
+            </p>
+        </div>
+    </section>
+
+    <!-- Search and Filters -->
+    <section class="section" style="padding-top: var(--spacing-md);">
+        <div class="container">
+            <!-- Search Bar -->
+            <div class="form-group" style="max-width: 500px; margin: 0 auto var(--spacing-md);">
+                <input type="text" id="product-search" class="form-input" placeholder="Buscar postres..."
+                    style="text-align: center;">
+            </div>
+
+            <!-- Category Filters -->
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="flanes">Flanes</button>
+                <button class="filter-btn" data-filter="carlota">Carlota</button>
+                <button class="filter-btn" data-filter="pudines">Pudines</button>
+                <button class="filter-btn" data-filter="tortas">Tortas</button>
+                <button class="filter-btn" data-filter="gelatinas">Gelatinas</button>
+                <button class="filter-btn" data-filter="tres-leches">Tres Leches</button>
+                <button class="filter-btn" data-filter="cheesecakes">Cheesecakes</button>
+                <button class="filter-btn" data-filter="brownies">Brownies</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="grid grid-3">
+
+                <!-- FLANES -->
+                <div class="card product-card" data-category="flanes">
+                    <div class="card-image">
+                        <img src="img/products/flanes/flan-vainilla.jpg" alt="Flan de Vainilla" data-lightbox>
+                        <span class="card-badge">Popular</span>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Flan de Vainilla</h3>
+                        <p class="card-description">
+                            Clásico flan de vainilla con textura cremosa y caramelo casero. Nuestro bestseller.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;" data-whatsapp-product="Flan de Vainilla">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card product-card" data-category="flanes">
+                    <div class="card-image">
+                        <img src="img/products/flanes/flan-coco.jpg" alt="Flan de Coco" data-lightbox>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Flan de Coco</h3>
+                        <p class="card-description">
+                            Delicioso flan con el sabor tropical del coco fresco. Suave y aromático.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;" data-whatsapp-product="Flan de Coco">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card product-card" data-category="flanes">
+                    <div class="card-image">
+                        <img src="img/products/flanes/flan-chocolate.jpg" alt="Flan de Chocolate" data-lightbox>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Flan de Chocolate</h3>
+                        <p class="card-description">
+                            Para los amantes del chocolate. Cremoso, intenso y absolutamente irresistible.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;" data-whatsapp-product="Flan de Chocolate">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card product-card" data-category="flanes">
+                    <div class="card-image">
+                        <img src="img/products/flanes/flan-queso.jpg" alt="Flan de Queso" data-lightbox>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Flan de Queso</h3>
+                        <p class="card-description">
+                            Combinación perfecta de flan y cheesecake. Cremoso con un toque de queso.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;" data-whatsapp-product="Flan de Queso">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <!-- CARLOTA -->
+                <div class="card product-card" data-category="carlota">
+                    <div class="card-image">
+                        <img src="img/products/carlota/carlota-limon.jpg" alt="Carlota de Limón" data-lightbox>
+                        <span class="card-badge">Refrescante</span>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Carlota de Limón</h3>
+                        <p class="card-description">
+                            Refrescante y ligera, con el toque cítrico perfecto del limón natural.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;" data-whatsapp-product="Carlota de Limón">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card product-card" data-category="carlota">
+                    <div class="card-image">
+                        <img src="img/products/carlota/carlota-fresa.jpg" alt="Carlota de Fresa" data-lightbox>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Carlota de Fresa</h3>
+                        <p class="card-description">
+                            Dulce y cremosa con fresas frescas. Un clásico que nunca falla.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;" data-whatsapp-product="Carlota de Fresa">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card product-card" data-category="carlota">
+                    <div class="card-image">
+                        <img src="img/products/carlota/carlota-oreo.jpg" alt="Carlota de Oreo" data-lightbox>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Carlota de Oreo</h3>
+                        <p class="card-description">
+                            Cremosa carlota con trozos de galleta Oreo. Favorita de niños y adultos.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;" data-whatsapp-product="Carlota de Oreo">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <!-- PUDINES -->
+                <div class="card product-card" data-category="pudines">
+                    <div class="card-image">
+                        <img src="img/products/pudines/pudin-pan.jpg" alt="Pudín de Pan" data-lightbox>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Pudín de Pan</h3>
+                        <p class="card-description">
+                            Tradicional pudín de pan con pasas y canela. Reconfortante y delicioso.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;" data-whatsapp-product="Pudín de Pan">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card product-card" data-category="pudines">
+                    <div class="card-image">
+                        <img src="img/products/pudines/pudin-chocolate.jpg" alt="Pudín de Chocolate" data-lightbox>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Pudín de Chocolate</h3>
+                        <p class="card-description">
+                            Rico pudín de chocolate, húmedo y esponjoso. Perfecto para los chocoadictos.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;"
+                            data-whatsapp-product="Pudín de Chocolate">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TORTAS -->
+                <div class="card product-card" data-category="tortas">
+                    <div class="card-image">
+                        <img src="img/products/tortas/torta-chocolate.jpg" alt="Torta de Chocolate" data-lightbox>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Torta de Chocolate</h3>
+                        <p class="card-description">
+                            Esponjosa torta de chocolate con cobertura de ganache. Ideal para celebraciones.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;"
+                            data-whatsapp-product="Torta de Chocolate">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card product-card" data-category="tortas">
+                    <div class="card-image">
+                        <img src="img/products/tortas/torta-vainilla.jpg" alt="Torta de Vainilla" data-lightbox>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Torta de Vainilla</h3>
+                        <p class="card-description">
+                            Clásica torta de vainilla suave y esponjosa. Perfecta para cualquier ocasión.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;" data-whatsapp-product="Torta de Vainilla">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card product-card" data-category="tortas">
+                    <div class="card-image">
+                        <img src="img/products/tortas/torta-zanahoria.jpg" alt="Torta de Zanahoria" data-lightbox>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Torta de Zanahoria</h3>
+                        <p class="card-description">
+                            Húmeda torta de zanahoria con nueces y cobertura de queso crema.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;"
+                            data-whatsapp-product="Torta de Zanahoria">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <!-- GELATINAS -->
+                <div class="card product-card" data-category="gelatinas">
+                    <div class="card-image">
+                        <img src="img/products/gelatinas/gelatina-mosaico.jpg" alt="Gelatina Mosaico" data-lightbox>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Gelatina Mosaico</h3>
+                        <p class="card-description">
+                            Colorida gelatina mosaico con cubos de diferentes sabores. Divertida y deliciosa.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;" data-whatsapp-product="Gelatina Mosaico">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card product-card" data-category="gelatinas">
+                    <div class="card-image">
+                        <img src="img/products/gelatinas/gelatina-leche.jpg" alt="Gelatina de Leche" data-lightbox>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Gelatina de Leche</h3>
+                        <p class="card-description">
+                            Suave gelatina de leche, cremosa y ligera. Perfecta para toda la familia.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;" data-whatsapp-product="Gelatina de Leche">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TRES LECHES -->
+                <div class="card product-card" data-category="tres-leches">
+                    <div class="card-image">
+                        <img src="img/products/tres-leches/tres-leches-clasico.jpg" alt="Tres Leches Clásico"
+                            data-lightbox>
+                        <span class="card-badge">Especial</span>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Tres Leches Clásico</h3>
+                        <p class="card-description">
+                            El clásico dominicano. Esponjoso, húmedo y con el balance perfecto de dulzura.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;"
+                            data-whatsapp-product="Tres Leches Clásico">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card product-card" data-category="tres-leches">
+                    <div class="card-image">
+                        <img src="img/products/tres-leches/tres-leches-chocolate.jpg" alt="Tres Leches de Chocolate"
+                            data-lightbox>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Tres Leches de Chocolate</h3>
+                        <p class="card-description">
+                            Versión de chocolate del clásico tres leches. Húmedo y chocolatoso.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;"
+                            data-whatsapp-product="Tres Leches de Chocolate">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <!-- CHEESECAKES -->
+                <div class="card product-card" data-category="cheesecakes">
+                    <div class="card-image">
+                        <img src="img/products/cheesecakes/cheesecake-clasico.jpg" alt="Cheesecake Clásico"
+                            data-lightbox>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Cheesecake Clásico</h3>
+                        <p class="card-description">
+                            Cremoso cheesecake estilo Nueva York con base de galleta. Simplemente perfecto.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;"
+                            data-whatsapp-product="Cheesecake Clásico">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card product-card" data-category="cheesecakes">
+                    <div class="card-image">
+                        <img src="img/products/cheesecakes/cheesecake-fresa.jpg" alt="Cheesecake de Fresa"
+                            data-lightbox>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Cheesecake de Fresa</h3>
+                        <p class="card-description">
+                            Cheesecake con cobertura de fresas frescas. Elegante y delicioso.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;"
+                            data-whatsapp-product="Cheesecake de Fresa">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card product-card" data-category="cheesecakes">
+                    <div class="card-image">
+                        <img src="img/products/cheesecakes/cheesecake-oreo.jpg" alt="Cheesecake de Oreo" data-lightbox>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Cheesecake de Oreo</h3>
+                        <p class="card-description">
+                            Cheesecake con trozos de Oreo y base de galleta. Irresistible.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;"
+                            data-whatsapp-product="Cheesecake de Oreo">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <!-- BROWNIES -->
+                <div class="card product-card" data-category="brownies">
+                    <div class="card-image">
+                        <img src="img/products/brownies/brownie-clasico.jpg" alt="Brownie Clásico" data-lightbox>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Brownie Clásico</h3>
+                        <p class="card-description">
+                            Brownie de chocolate intenso, húmedo por dentro y crujiente por fuera.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;" data-whatsapp-product="Brownie Clásico">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card product-card" data-category="brownies">
+                    <div class="card-image">
+                        <img src="img/products/brownies/brownie-nueces.jpg" alt="Brownie con Nueces" data-lightbox>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Brownie con Nueces</h3>
+                        <p class="card-description">
+                            Brownie con trozos de nueces tostadas. Textura perfecta y sabor intenso.
+                        </p>
+                    </div>
+                    <div class="card-footer">
+                        <button class="btn btn-whatsapp" style="width: 100%;"
+                            data-whatsapp-product="Brownie con Nueces">
+                            <i class="fab fa-whatsapp"></i> Pedir por WhatsApp
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section section-alt">
+        <div class="container text-center">
+            <h2>¿No encuentras lo que buscas?</h2>
+            <p style="max-width: 600px; margin: 0 auto var(--spacing-md);">
+                Contáctanos por WhatsApp y con gusto te ayudaremos a crear el postre perfecto para tu ocasión especial.
+            </p>
+            <a href="#" class="btn btn-secondary" data-whatsapp-product="Consulta sobre Postre Personalizado">
+                <i class="fab fa-whatsapp"></i> Contactar por WhatsApp
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>YRdesserts</h3>
+                    <p>
+                        Creando momentos dulces con postres artesanales hechos con amor y los mejores ingredientes.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-icon" title="WhatsApp" data-whatsapp-product="Consulta General"><i
+                                class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <div class="footer-links">
+                        <a href="index.html" class="footer-link">Inicio</a>
+                        <a href="postres.html" class="footer-link">Nuestros Postres</a>
+                        <a href="historia.html" class="footer-link">Nuestra Historia</a>
+                        <a href="menu.html" class="footer-link">Menú</a>
+                        <a href="contacto.html" class="footer-link">Contacto</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Categorías</h3>
+                    <div class="footer-links">
+                        <a href="#flanes" class="footer-link">Flanes</a>
+                        <a href="#carlota" class="footer-link">Carlota</a>
+                        <a href="#tres-leches" class="footer-link">Tres Leches</a>
+                        <a href="#cheesecakes" class="footer-link">Cheesecakes</a>
+                        <a href="#brownies" class="footer-link">Brownies</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link" data-whatsapp-product="Consulta General">
+                            <i class="fab fa-whatsapp"></i> WhatsApp: +1 809-123-4567
+                        </a>
+                        <a href="mailto:info@yrdesserts.com" class="footer-link">
+                            <i class="fas fa-envelope"></i> info@yrdesserts.com
+                        </a>
+                        <p class="footer-link">
+                            <i class="fas fa-clock"></i> Lun - Dom: 8:00 AM - 8:00 PM
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 YRdesserts. Todos los derechos reservados. Hecho con <span
+                        style="color: #D84315;">♥</span> en República Dominicana.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="#" class="whatsapp-float" data-whatsapp-product="Consulta General" title="Chatea con nosotros">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close">&times;</button>
+            <img id="lightbox-img" src="" alt="">
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

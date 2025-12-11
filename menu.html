@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Menú completo de YRdesserts con todos nuestros postres artesanales, precios y tamaños disponibles.">
+    <title>Menú - YRdesserts</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-logo">
+                <span>YRdesserts</span>
+            </a>
+
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <ul class="navbar-menu">
+                <li><a href="index.html" class="navbar-link">Inicio</a></li>
+                <li><a href="postres.html" class="navbar-link">Nuestros Postres</a></li>
+                <li><a href="historia.html" class="navbar-link">Nuestra Historia</a></li>
+                <li><a href="menu.html" class="navbar-link">Menú</a></li>
+                <li><a href="contacto.html" class="navbar-link">Contacto</a></li>
+                <li><a href="#" class="navbar-cta" data-whatsapp-product="Consulta General">Hacer Pedido</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="section"
+        style="padding-top: 120px; background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-beige) 100%);">
+        <div class="container text-center">
+            <h1>Nuestro Menú</h1>
+            <p style="max-width: 700px; margin: 0 auto; font-size: 1.125rem;">
+                Explora nuestra deliciosa variedad de postres artesanales. Todos los precios incluyen
+                preparación fresca el día de tu pedido.
+            </p>
+        </div>
+    </section>
+
+    <!-- Menu Categories -->
+    <section class="section">
+        <div class="container">
+
+            <!-- Flanes -->
+            <div style="margin-bottom: var(--spacing-xl);">
+                <h2
+                    style="color: var(--color-primary); border-bottom: 3px solid var(--color-primary); padding-bottom: var(--spacing-sm); margin-bottom: var(--spacing-md);">
+                    <i class="fas fa-birthday-cake"></i> Flanes
+                </h2>
+                <div class="grid grid-2">
+                    <div class="card">
+                        <div class="card-content">
+                            <div class="flex-between">
+                                <h3 class="card-title">Flan de Vainilla</h3>
+                                <span class="card-price">RD$ 350</span>
+                            </div>
+                            <p class="card-description">Clásico flan de vainilla con caramelo casero</p>
+                            <p
+                                style="font-size: 0.875rem; color: var(--color-accent-light); margin-bottom: var(--spacing-sm);">
+                                <i class="fas fa-ruler"></i> Tamaños: Individual, Mediano (6 porciones), Grande (12
+                                porciones)
+                            </p>
+                            <button class="btn btn-whatsapp btn-sm" data-whatsapp-product="Flan de Vainilla">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-content">
+                            <div class="flex-between">
+                                <h3 class="card-title">Flan de Coco</h3>
+                                <span class="card-price">RD$ 400</span>
+                            </div>
+                            <p class="card-description">Flan con coco fresco, suave y aromático</p>
+                            <p
+                                style="font-size: 0.875rem; color: var(--color-accent-light); margin-bottom: var(--spacing-sm);">
+                                <i class="fas fa-ruler"></i> Tamaños: Individual, Mediano, Grande
+                            </p>
+                            <button class="btn btn-whatsapp btn-sm" data-whatsapp-product="Flan de Coco">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-content">
+                            <div class="flex-between">
+                                <h3 class="card-title">Flan de Chocolate</h3>
+                                <span class="card-price">RD$ 400</span>
+                            </div>
+                            <p class="card-description">Cremoso flan de chocolate intenso</p>
+                            <p
+                                style="font-size: 0.875rem; color: var(--color-accent-light); margin-bottom: var(--spacing-sm);">
+                                <i class="fas fa-ruler"></i> Tamaños: Individual, Mediano, Grande
+                            </p>
+                            <button class="btn btn-whatsapp btn-sm" data-whatsapp-product="Flan de Chocolate">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-content">
+                            <div class="flex-between">
+                                <h3 class="card-title">Flan de Queso</h3>
+                                <span class="card-price">RD$ 450</span>
+                            </div>
+                            <p class="card-description">Mezcla perfecta de flan y cheesecake</p>
+                            <p
+                                style="font-size: 0.875rem; color: var(--color-accent-light); margin-bottom: var(--spacing-sm);">
+                                <i class="fas fa-ruler"></i> Tamaños: Individual, Mediano, Grande
+                            </p>
+                            <button class="btn btn-whatsapp btn-sm" data-whatsapp-product="Flan de Queso">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carlota -->
+            <div style="margin-bottom: var(--spacing-xl);">
+                <h2
+                    style="color: var(--color-primary); border-bottom: 3px solid var(--color-primary); padding-bottom: var(--spacing-sm); margin-bottom: var(--spacing-md);">
+                    <i class="fas fa-ice-cream"></i> Carlota
+                </h2>
+                <div class="grid grid-2">
+                    <div class="card">
+                        <div class="card-content">
+                            <div class="flex-between">
+                                <h3 class="card-title">Carlota de Limón</h3>
+                                <span class="card-price">RD$ 500</span>
+                            </div>
+                            <p class="card-description">Refrescante carlota con limón natural</p>
+                            <p
+                                style="font-size: 0.875rem; color: var(--color-accent-light); margin-bottom: var(--spacing-sm);">
+                                <i class="fas fa-ruler"></i> Tamaños: Mediano, Grande
+                            </p>
+                            <button class="btn btn-whatsapp btn-sm" data-whatsapp-product="Carlota de Limón">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-content">
+                            <div class="flex-between">
+                                <h3 class="card-title">Carlota de Fresa</h3>
+                                <span class="card-price">RD$ 550</span>
+                            </div>
+                            <p class="card-description">Cremosa carlota con fresas frescas</p>
+                            <p
+                                style="font-size: 0.875rem; color: var(--color-accent-light); margin-bottom: var(--spacing-sm);">
+                                <i class="fas fa-ruler"></i> Tamaños: Mediano, Grande
+                            </p>
+                            <button class="btn btn-whatsapp btn-sm" data-whatsapp-product="Carlota de Fresa">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-content">
+                            <div class="flex-between">
+                                <h3 class="card-title">Carlota de Oreo</h3>
+                                <span class="card-price">RD$ 550</span>
+                            </div>
+                            <p class="card-description">Con trozos de galleta Oreo</p>
+                            <p
+                                style="font-size: 0.875rem; color: var(--color-accent-light); margin-bottom: var(--spacing-sm);">
+                                <i class="fas fa-ruler"></i> Tamaños: Mediano, Grande
+                            </p>
+                            <button class="btn btn-whatsapp btn-sm" data-whatsapp-product="Carlota de Oreo">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tres Leches -->
+            <div style="margin-bottom: var(--spacing-xl);">
+                <h2
+                    style="color: var(--color-primary); border-bottom: 3px solid var(--color-primary); padding-bottom: var(--spacing-sm); margin-bottom: var(--spacing-md);">
+                    <i class="fas fa-cookie-bite"></i> Tres Leches
+                </h2>
+                <div class="grid grid-2">
+                    <div class="card">
+                        <div class="card-content">
+                            <div class="flex-between">
+                                <h3 class="card-title">Tres Leches Clásico</h3>
+                                <span class="card-price">RD$ 600</span>
+                            </div>
+                            <p class="card-description">El clásico dominicano, húmedo y delicioso</p>
+                            <p
+                                style="font-size: 0.875rem; color: var(--color-accent-light); margin-bottom: var(--spacing-sm);">
+                                <i class="fas fa-ruler"></i> Tamaños: Mediano (8 porciones), Grande (16 porciones)
+                            </p>
+                            <button class="btn btn-whatsapp btn-sm" data-whatsapp-product="Tres Leches Clásico">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-content">
+                            <div class="flex-between">
+                                <h3 class="card-title">Tres Leches de Chocolate</h3>
+                                <span class="card-price">RD$ 650</span>
+                            </div>
+                            <p class="card-description">Versión de chocolate del clásico</p>
+                            <p
+                                style="font-size: 0.875rem; color: var(--color-accent-light); margin-bottom: var(--spacing-sm);">
+                                <i class="fas fa-ruler"></i> Tamaños: Mediano, Grande
+                            </p>
+                            <button class="btn btn-whatsapp btn-sm" data-whatsapp-product="Tres Leches de Chocolate">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cheesecakes -->
+            <div style="margin-bottom: var(--spacing-xl);">
+                <h2
+                    style="color: var(--color-primary); border-bottom: 3px solid var(--color-primary); padding-bottom: var(--spacing-sm); margin-bottom: var(--spacing-md);">
+                    <i class="fas fa-cheese"></i> Cheesecakes
+                </h2>
+                <div class="grid grid-2">
+                    <div class="card">
+                        <div class="card-content">
+                            <div class="flex-between">
+                                <h3 class="card-title">Cheesecake Clásico</h3>
+                                <span class="card-price">RD$ 700</span>
+                            </div>
+                            <p class="card-description">Cremoso cheesecake estilo Nueva York</p>
+                            <p
+                                style="font-size: 0.875rem; color: var(--color-accent-light); margin-bottom: var(--spacing-sm);">
+                                <i class="fas fa-ruler"></i> Tamaños: Mediano, Grande
+                            </p>
+                            <button class="btn btn-whatsapp btn-sm" data-whatsapp-product="Cheesecake Clásico">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-content">
+                            <div class="flex-between">
+                                <h3 class="card-title">Cheesecake de Fresa</h3>
+                                <span class="card-price">RD$ 750</span>
+                            </div>
+                            <p class="card-description">Con cobertura de fresas frescas</p>
+                            <p
+                                style="font-size: 0.875rem; color: var(--color-accent-light); margin-bottom: var(--spacing-sm);">
+                                <i class="fas fa-ruler"></i> Tamaños: Mediano, Grande
+                            </p>
+                            <button class="btn btn-whatsapp btn-sm" data-whatsapp-product="Cheesecake de Fresa">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-content">
+                            <div class="flex-between">
+                                <h3 class="card-title">Cheesecake de Oreo</h3>
+                                <span class="card-price">RD$ 750</span>
+                            </div>
+                            <p class="card-description">Con trozos de Oreo y base de galleta</p>
+                            <p
+                                style="font-size: 0.875rem; color: var(--color-accent-light); margin-bottom: var(--spacing-sm);">
+                                <i class="fas fa-ruler"></i> Tamaños: Mediano, Grande
+                            </p>
+                            <button class="btn btn-whatsapp btn-sm" data-whatsapp-product="Cheesecake de Oreo">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Otros Postres -->
+            <div style="margin-bottom: var(--spacing-xl);">
+                <h2
+                    style="color: var(--color-primary); border-bottom: 3px solid var(--color-primary); padding-bottom: var(--spacing-sm); margin-bottom: var(--spacing-md);">
+                    <i class="fas fa-cookie"></i> Otros Postres
+                </h2>
+                <div class="grid grid-2">
+                    <div class="card">
+                        <div class="card-content">
+                            <div class="flex-between">
+                                <h3 class="card-title">Brownies</h3>
+                                <span class="card-price">RD$ 50/u</span>
+                            </div>
+                            <p class="card-description">Brownies de chocolate, húmedos y deliciosos</p>
+                            <p
+                                style="font-size: 0.875rem; color: var(--color-accent-light); margin-bottom: var(--spacing-sm);">
+                                <i class="fas fa-info-circle"></i> Pedido mínimo: 6 unidades
+                            </p>
+                            <button class="btn btn-whatsapp btn-sm" data-whatsapp-product="Brownies">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-content">
+                            <div class="flex-between">
+                                <h3 class="card-title">Pudín de Pan</h3>
+                                <span class="card-price">RD$ 400</span>
+                            </div>
+                            <p class="card-description">Tradicional pudín con pasas y canela</p>
+                            <p
+                                style="font-size: 0.875rem; color: var(--color-accent-light); margin-bottom: var(--spacing-sm);">
+                                <i class="fas fa-ruler"></i> Tamaños: Mediano, Grande
+                            </p>
+                            <button class="btn btn-whatsapp btn-sm" data-whatsapp-product="Pudín de Pan">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-content">
+                            <div class="flex-between">
+                                <h3 class="card-title">Gelatinas</h3>
+                                <span class="card-price">RD$ 300</span>
+                            </div>
+                            <p class="card-description">Variedad de sabores y presentaciones</p>
+                            <p
+                                style="font-size: 0.875rem; color: var(--color-accent-light); margin-bottom: var(--spacing-sm);">
+                                <i class="fas fa-palette"></i> Sabores: Mosaico, Leche, Frutas
+                            </p>
+                            <button class="btn btn-whatsapp btn-sm" data-whatsapp-product="Gelatinas">
+                                <i class="fab fa-whatsapp"></i> Pedir
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Customization Info -->
+    <section class="section section-alt">
+        <div class="container">
+            <div class="text-center">
+                <h2>Personalización Disponible</h2>
+                <p style="max-width: 700px; margin: 0 auto var(--spacing-md);">
+                    ¿Necesitas un postre personalizado para tu evento especial? Podemos adaptar nuestros postres
+                    a tus necesidades: decoraciones especiales, tamaños personalizados, sabores combinados y más.
+                </p>
+                <a href="#" class="btn btn-secondary" data-whatsapp-product="Consulta sobre Personalización">
+                    <i class="fab fa-whatsapp"></i> Consultar Personalización
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>YRdesserts</h3>
+                    <p>
+                        Creando momentos dulces con postres artesanales hechos con amor y los mejores ingredientes.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" title="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-icon" title="WhatsApp" data-whatsapp-product="Consulta General"><i
+                                class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Enlaces Rápidos</h3>
+                    <div class="footer-links">
+                        <a href="index.html" class="footer-link">Inicio</a>
+                        <a href="postres.html" class="footer-link">Nuestros Postres</a>
+                        <a href="historia.html" class="footer-link">Nuestra Historia</a>
+                        <a href="menu.html" class="footer-link">Menú</a>
+                        <a href="contacto.html" class="footer-link">Contacto</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Categorías</h3>
+                    <div class="footer-links">
+                        <a href="postres.html#flanes" class="footer-link">Flanes</a>
+                        <a href="postres.html#carlota" class="footer-link">Carlota</a>
+                        <a href="postres.html#tres-leches" class="footer-link">Tres Leches</a>
+                        <a href="postres.html#cheesecakes" class="footer-link">Cheesecakes</a>
+                        <a href="postres.html#brownies" class="footer-link">Brownies</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link" data-whatsapp-product="Consulta General">
+                            <i class="fab fa-whatsapp"></i> WhatsApp: +1 809-123-4567
+                        </a>
+                        <a href="mailto:info@yrdesserts.com" class="footer-link">
+                            <i class="fas fa-envelope"></i> info@yrdesserts.com
+                        </a>
+                        <p class="footer-link">
+                            <i class="fas fa-clock"></i> Lun - Dom: 8:00 AM - 8:00 PM
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 YRdesserts. Todos los derechos reservados. Hecho con <span
+                        style="color: #D84315;">♥</span> en República Dominicana.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="#" class="whatsapp-float" data-whatsapp-product="Consulta General" title="Chatea con nosotros">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
